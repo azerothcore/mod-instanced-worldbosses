@@ -4,6 +4,7 @@
 
 #include "Corpse.h"
 #include "Group.h"
+#include "ObjectMgr.h"
 #include "ScriptMgr.h"
 #include "ScriptedCreature.h"
 #include "ScriptedGossip.h"
